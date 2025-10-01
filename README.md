@@ -38,7 +38,7 @@ python main.py -p "YourPasswordHere"
 Example:
 
 ```bash
-python main.py -p "Advik007*"
+python main.py -p "Lemon007*"
 ```
 
 Output:
@@ -47,7 +47,7 @@ Output:
 <ASCII Banner>
 Welcome to EntropyX - A tool to check the strength of your password!
 
-Advik007* is very weak
+Lemon007* is very weak
 [████----------------] 26.53 bits
 ```
 
